@@ -1,2 +1,5 @@
-# AAPL-Fundamental-Analysis
-Fundamental analysis of Apple Inc. for ECON 450 course
+# Apple Inc. (AAPL)
+
+- **Sector:** Technology
+- **Industry:** Consumer Electronics
+- **Market Cap:** 3.49T
